@@ -11,6 +11,6 @@
 3. Found the .sql file to deploy the database <br/>
 `db_vacations.sql`
 
-4. In my case, I used <a href="https://www.mysql.com/products/workbench/">MySQL Workbench</a> to run that .sql file
+4. In my case, I used <a href="https://www.mysql.com/products/workbench/">MySQL Workbench</a> to run the .sql file
 
 > Now you must follow the steps for the <a href="https://github.com/aaronmed/play-framework-vacations/wiki/Framework-Installation-guide"> Framework Installation guide </a> 
