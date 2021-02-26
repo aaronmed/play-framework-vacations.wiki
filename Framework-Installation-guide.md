@@ -1,6 +1,6 @@
 # Framework Installation
 > Require: Follow the steps for the <a href="https://github.com/aaronmed/play-framework-vacations/wiki/Database-Installation-guide"> Database Installation guide</a>
 
-1. YDownload the version 1.4.5 of Play Framework from here: <a href="https://www.playframework.com/releases"> Play Framework </a>
+1. Download the version 1.4.5 of Play Framework from here: <a href="https://www.playframework.com/releases"> Play Framework </a>
 
 2. 
