@@ -11,4 +11,4 @@
 1. Go to the command line, access the project folder and run
 `play run`
 
-2. And in <a href="localhost:9000/home">localhost:9000/home</a> you will have deployed the project
+2. And in <a href="http://localhost:9000/home">localhost:9000/home</a> you will have deployed the project
