@@ -21,7 +21,7 @@
 2. Now you have to open the project on Eclipse and run the rental-vacational.launch
 ***
 
-Finally, enter to the file application.conf that is on the folder conf
+Finally, enter to the file application.conf that is on the "conf" folder
 
 Change this:
     `db.default=mysql://root@localhost/db_vacations`
