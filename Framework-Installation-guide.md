@@ -9,6 +9,7 @@
 
 ***
 1. Go to the command line, access the project folder and run
+
 `play run`
 
 2. And in <a href="http://localhost:9000/home">localhost:9000/home</a> you will have deployed the project
@@ -16,6 +17,7 @@
 ***
 
 1. Preparing the project to be executed from <a href="https://www.eclipse.org/downloads/">Eclipse</a>
+
 `play eclipsify`
 
 2. Now you have to open the project on Eclipse and run the rental-vacational.launch
