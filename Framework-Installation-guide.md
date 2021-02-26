@@ -3,4 +3,12 @@
 
 1. Download the version 1.4.5 of Play Framework from here: <a href="https://www.playframework.com/releases"> Play Framework </a>
 
-2. 
+2. You need to have at least Java 8 installed
+
+3. Now you have different options
+
+***
+1. Go to the command line, access the project folder and run
+`play run`
+
+2. And in <a href="localhost:9000/home">localhost:9000/home</a> you will have deployed the project
