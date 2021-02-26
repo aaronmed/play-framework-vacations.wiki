@@ -24,9 +24,11 @@
 Finally, enter to the file application.conf that is on "conf" folder
 
 Change this:
+
     `db.default=mysql://root@localhost/db_vacations`
 
 To this:
+
     `db.default=mysql://user:passwrd@localhost/database_name`
 
 After all, in <a href="http://localhost:9000/home">localhost:9000/home</a> you will have deployed the project
