@@ -13,4 +13,4 @@
 
 4. In my case, I used <a href="https://www.mysql.com/products/workbench/">MySQL Workbench</a> to run that .sql file
 
-> Now you must follow the steps for the <a href="https://github.com/aaronmed/full-stack-project-vacation/wiki/Framework-Installation-guide"> Framework Installation guide </a> 
+> Now you must follow the steps for the <a href="https://github.com/aaronmed/play-framework-vacations/wiki/Framework-Installation-guide"> Framework Installation guide </a> 
